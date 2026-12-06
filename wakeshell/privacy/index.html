@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WakeShell: политика конфиденциальности · Privacy policy</title>
+<meta name="description" content="Политика конфиденциальности приложения WakeShell. Privacy policy of the WakeShell app.">
+<style>
+  @font-face { font-family: Manrope; font-weight: 500; src: url(../../fonts/manrope_medium.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: Manrope; font-weight: 700; src: url(../../fonts/manrope_bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: Manrope; font-weight: 800; src: url(../../fonts/manrope_extrabold.ttf) format("truetype"); font-display: swap; }
+  :root {
+    --bg: #F4F6FA; --card: #FFFFFF; --text: #121826; --dim: #5B6474; --line: #E3E7EF;
+    --accent: #15803D;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0D1117; --card: #161B24; --text: #EEF1F6; --dim: #9AA3B2; --line: #252C38; --accent: #4ADE80; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; font-family: Manrope, system-ui, sans-serif; font-weight: 500;
+    background: var(--bg); color: var(--text); display: flex; justify-content: center;
+    padding: 48px 20px;
+  }
+  main { width: 100%; max-width: 520px; }
+  .mark { width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center; background: #1E293B; }
+  h1 { font-weight: 800; font-size: 32px; letter-spacing: -0.5px; margin: 24px 0 12px; }
+  p { color: var(--dim); font-size: 17px; line-height: 1.55; margin: 0 0 12px; }
+  h2 { font-weight: 700; font-size: 18px; margin: 28px 0 8px; }
+  ul { color: var(--dim); font-size: 17px; line-height: 1.55; margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .meta { font-size: 14px; }
+  .lang { display: flex; gap: 12px; margin: 0 0 8px; font-size: 15px; }
+  section + section { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--line); }
+  footer { margin-top: 40px; font-size: 13px; color: var(--dim); }
+  footer a { color: var(--dim); }
+</style>
+</head>
+<body>
+<main>
+  <nav class="lang"><a href="#ru">Русский</a><a href="#en">English</a></nav>
+  <div class="mark" aria-hidden="true">
+    <svg width="36" height="36" viewBox="0 0 24 24"><path fill="#4ADE80" d="M13,3h-2v10h2L13,3zM17.83,5.17l-1.42,1.42C17.99,7.86 19,9.81 19,12c0,3.87 -3.13,7 -7,7s-7,-3.13 -7,-7c0,-2.19 1.01,-4.14 2.58,-5.42L6.17,5.17C4.23,6.82 3,9.26 3,12c0,4.97 4.03,9 9,9s9,-4.03 9,-9c0,-2.74 -1.23,-5.18 -3.17,-6.83z"/></svg>
+  </div>
+
+  <section id="ru">
+  <h1>Политика конфиденциальности WakeShell</h1>
+  <p class="meta">Редакция от 6 декабря 2026 г.</p>
+
+  <p>WakeShell включает, выключает и перезагружает ваши серверы и запускает на них команды по SSH. У приложения нет своих серверов: оно связывается только с теми адресами, которые вы сами указали. Разработчик не получает, не хранит и не передаёт никому ваши данные.</p>
+
+  <h2>Что хранится на телефоне</h2>
+  <ul>
+    <li>Серверы и команды, которые вы добавили: адрес, порт, имя пользователя, MAC-адрес, пароли SSH и sudo, тексты команд.</li>
+    <li>SSH-ключ, созданный приложением, и ключи серверов, к которым вы подключались (чтобы заметить подмену сервера).</li>
+    <li>Настройки, последний известный статус серверов («в сети / выключен») и результат последнего запуска команд.</li>
+    <li>Пароли и закрытый ключ хранятся зашифрованными ключом из защищённого хранилища Android (Android Keystore). Данные приложения не попадают в резервные копии Android в облако.</li>
+  </ul>
+
+  <h2>Что и куда передаётся</h2>
+  <ul>
+    <li>Имя пользователя, пароль или SSH-ключ и текст команды отправляются только на сервер, к которому относится команда, по зашифрованному протоколу SSH.</li>
+    <li>Для включения по Wake-on-LAN приложение отправляет в вашу сеть пакет с MAC-адресом сервера.</li>
+    <li>Чтобы показать, включён ли сервер, приложение проверяет его доступность (ping или порт SSH).</li>
+    <li>«Найти сервер в сети» по вашему запросу перебирает адреса вашей локальной сети на порту SSH и показывает найденные серверы с их именами. Результаты нигде не сохраняются, пока вы не добавите сервер.</li>
+    <li>Ссылки «Политика конфиденциальности» и «Поддержать автора» открываются в вашем браузере.</li>
+  </ul>
+
+  <h2>Резервная копия</h2>
+  <ul>
+    <li>Экспорт сохраняет серверы, команды и SSH-ключ в файл, который вы выбираете сами. Если задать пароль, файл шифруется (AES-256-GCM); без пароля пароли и ключ в нём не зашифрованы. Приложение никуда этот файл не отправляет.</li>
+  </ul>
+
+  <h2>Чего в WakeShell нет</h2>
+  <ul>
+    <li>Рекламы, аналитики, счётчиков, отчётов о сбоях и любых других сторонних сервисов.</li>
+    <li>Учётных записей и регистрации.</li>
+  </ul>
+
+  <h2>Разрешения</h2>
+  <ul>
+    <li>Интернет и состояние сети: связь с вашими серверами и проверка, в какой сети сейчас телефон.</li>
+    <li>Работа в фоне и уведомления: пока сервер выключается или включается, приложение показывает ход ожидания в уведомлении, и его можно отменить.</li>
+  </ul>
+
+  <h2>Как удалить данные</h2>
+  <ul>
+    <li>Удалите серверы и команды в приложении или удалите само приложение: это удаляет все его данные с телефона.</li>
+    <li>SSH-ключ приложения, который вы установили на сервер, удаляется на самом сервере (файл <code>~/.ssh/authorized_keys</code>).</li>
+  </ul>
+
+  <h2>Дети</h2>
+  <p>WakeShell не предназначен специально для детей и не собирает данные о них.</p>
+
+  <h2>Изменения и контакты</h2>
+  <p>Если политика изменится, новая редакция появится на этой странице с новой датой.</p>
+  <p>Вопросы о конфиденциальности: <a href="mailto:aexaris.apps.support@gmail.com">aexaris.apps.support@gmail.com</a>.</p>
+  </section>
+
+  <section id="en" lang="en">
+  <h1>WakeShell privacy policy</h1>
+  <p class="meta">Version of December 6, 2026.</p>
+
+  <p>WakeShell powers your servers on, shuts them down and reboots them, and runs commands on them over SSH. The app has no servers of its own: it connects only to the addresses you enter. The developer does not receive, store or share any of your data.</p>
+
+  <h2>What is stored on the phone</h2>
+  <ul>
+    <li>The servers and commands you add: address, port, user name, MAC address, SSH and sudo passwords, command scripts.</li>
+    <li>The SSH key the app creates, and the host keys of servers you have connected to (to notice a substituted server).</li>
+    <li>Settings, the last known server status ("online / off") and the result of the last command runs.</li>
+    <li>Passwords and the private key are stored encrypted with a key from Android's secure storage (Android Keystore). App data is excluded from Android cloud backups.</li>
+  </ul>
+
+  <h2>What is sent and where</h2>
+  <ul>
+    <li>The user name, password or SSH key and the command text are sent only to the server the command belongs to, over the encrypted SSH protocol.</li>
+    <li>To power a server on with Wake-on-LAN, the app sends a packet with the server's MAC address to your network.</li>
+    <li>To show whether a server is on, the app checks if it responds (ping or the SSH port).</li>
+    <li>"Find a server on the network", when you start it, tries the addresses of your local network on the SSH port and shows the servers it finds with their names. Nothing is saved until you add a server.</li>
+    <li>The "Privacy policy" and "Support the author" links open in your browser.</li>
+  </ul>
+
+  <h2>Backup</h2>
+  <ul>
+    <li>Export saves servers, commands and the SSH key to a file you choose. With a password the file is encrypted (AES-256-GCM); without one, the passwords and the key in it are not encrypted. The app does not send this file anywhere.</li>
+  </ul>
+
+  <h2>What WakeShell does not have</h2>
+  <ul>
+    <li>Ads, analytics, trackers, crash reporting or any other third-party services.</li>
+    <li>Accounts or sign-up.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li>Internet and network state: to reach your servers and to see which network the phone is on.</li>
+    <li>Background work and notifications: while a server shuts down or powers on, the app shows the progress in a notification, where it can be cancelled.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li>Delete servers and commands in the app, or uninstall the app: this deletes all of its data from the phone.</li>
+    <li>The app's SSH key that you installed on a server is removed on the server itself (the <code>~/.ssh/authorized_keys</code> file).</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>WakeShell is not directed at children and collects no data about them.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will appear on this page with a new date.</p>
+  <p>Privacy questions: <a href="mailto:aexaris.apps.support@gmail.com">aexaris.apps.support@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <a href="https://github.com/ni-k1ta/wakeshell">WakeShell on GitHub</a> · <a href="../../support/">Поддержать автора · Support the author</a>
+  </footer>
+</main>
+</body>
+</html>
