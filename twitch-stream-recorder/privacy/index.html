@@ -71,6 +71,13 @@
     <li>Обработку данных на стороне Twitch описывает <a href="https://www.twitch.tv/p/legal/privacy-notice/">уведомление о конфиденциальности Twitch</a>.</li>
   </ul>
 
+  <h2>Чат Twitch (если включён)</h2>
+  <ul>
+    <li>Чтобы записать чат, приложение подключается к чату канала Twitch анонимно, без вашего аккаунта, как гость. Сообщения зрителей (имя, цвет, значки, текст, время) сохраняются в файл <code>chat.json</code> рядом с записью и, в зависимости от настроек, рисуются в видео или сохраняются как субтитры. Если видео с чатом публикуется в Telegram, сообщения зрителей видны в нём так же, как в эфире.</li>
+    <li>Картинки смайлов и значков загружаются с серверов Twitch (значки — через Twitch API с вашим токеном) и хранятся в папке <code>chat-cache</code> в папке данных приложения.</li>
+    <li>Если включены смайлы 7TV, BetterTTV и FrankerFaceZ, списки смайлов и их картинки загружаются с серверов этих сервисов (7tv.io, betterttv.net и их CDN). Им передаётся ID канала Twitch; они видят ваш IP-адрес, как при открытии любой страницы. Это выключено по умолчанию.</li>
+  </ul>
+
   <h2>Telegram (если включено)</h2>
   <ul>
     <li>Токен бота, API ID и API hash, которые вы указываете в настройках, используются только для связи с Telegram. Через них приложение публикует пост о трансляции, загружает записи в ваш канал и чат обсуждения, а при включённой настройке отправляет сообщения об ошибках в указанный вами чат.</li>
@@ -98,7 +105,7 @@
 
   <h2>Чего в Twitch Stream Recorder нет</h2>
   <ul>
-    <li>Рекламы, аналитики, счётчиков, отчётов о сбоях разработчику и любых других сторонних сервисов, кроме Twitch, Telegram, GitHub (проверка обновлений) и перечисленных выше менеджеров пакетов.</li>
+    <li>Рекламы, аналитики, счётчиков, отчётов о сбоях разработчику и любых других сторонних сервисов, кроме Twitch, Telegram, GitHub (проверка обновлений), сервисов смайлов (если вы их включили) и перечисленных выше менеджеров пакетов.</li>
     <li>Своих учётных записей: приложение пользуется вашим аккаунтом Twitch и вашим ботом Telegram.</li>
   </ul>
 
@@ -133,6 +140,13 @@
     <li>How Twitch handles data is described in the <a href="https://www.twitch.tv/p/legal/privacy-notice/">Twitch Privacy Notice</a>.</li>
   </ul>
 
+  <h2>Twitch chat (if turned on)</h2>
+  <ul>
+    <li>To record the chat, the app connects to the Twitch chat of the channel anonymously, as a guest, without your account. Viewers' messages (name, color, badges, text, time) are saved to a <code>chat.json</code> file next to the recording and, depending on the settings, drawn into the video or saved as subtitles. If a video with the chat is published to Telegram, the viewers' messages are visible in it just as in the stream.</li>
+    <li>Emote and badge pictures are loaded from Twitch's servers (badges through the Twitch API with your token) and kept in the <code>chat-cache</code> folder in the app's data folder.</li>
+    <li>If 7TV, BetterTTV and FrankerFaceZ emotes are turned on, emote lists and pictures are loaded from these services' servers (7tv.io, betterttv.net and their CDNs). They receive the Twitch channel ID and see your IP address, as with any web page you open. This is off by default.</li>
+  </ul>
+
   <h2>Telegram (if turned on)</h2>
   <ul>
     <li>The bot token, API ID and API hash you enter in the settings are used only to talk to Telegram. With them the app publishes a post about the stream, uploads recordings to your channel and its discussion group and, if set up, sends error messages to a chat you choose.</li>
@@ -160,7 +174,7 @@
 
   <h2>What Twitch Stream Recorder does not have</h2>
   <ul>
-    <li>Ads, analytics, trackers, crash reports to the developer or any other third-party services besides Twitch, Telegram, GitHub (update check) and the package managers above.</li>
+    <li>Ads, analytics, trackers, crash reports to the developer or any other third-party services besides Twitch, Telegram, GitHub (update check), the emote services (if you turn them on) and the package managers above.</li>
     <li>Accounts of its own: the app uses your Twitch account and your Telegram bot.</li>
   </ul>
 
